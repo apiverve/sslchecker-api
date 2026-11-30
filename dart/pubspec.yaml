@@ -1,0 +1,16 @@
+name: apiverve_sslchecker
+description: "SSL Checker is an SSL certificate API that connects to a website and checks its live certificate in seconds. It returns the certificate details, whether the chain verifies to a trusted root and matches the hostname, the negotiated TLS version and cipher, HSTS and OCSP stapling, plus expiry signals: valid or expired, days until expiry, expiring soon and self-signed."
+version: 1.2.7
+homepage: https://apiverve.com/marketplace/sslchecker?utm_source=dart&utm_medium=referral&utm_content=homepage
+repository: https://github.com/apiverve/sslchecker-api/tree/main/dart
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  http: ^1.1.0
+  http_parser: ^4.0.0
+
+dev_dependencies:
+  lints: ^3.0.0
+  test: ^1.24.0
